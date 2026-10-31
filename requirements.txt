@@ -1,5 +1,5 @@
-Flask>=3.0,<4
-Pillow>=10,<13
-torch>=2.3,<3
-torchvision>=0.18,<1
-gunicorn>=22,<24
+Flask==3.0.0
+Pillow==10.0.1
+numpy==1.26.0
+tensorflow>=2.14.0
+gunicorn>=21.2.0
