@@ -1,11 +1,5 @@
 # 🌾 HarvestAI — Fruit & Crop Maturity Classification
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.14%2B-orange.svg)](https://www.tensorflow.org/)
-[![Flask](https://img.shields.io/badge/Flask-3.0%2B-green.svg)](https://flask.palletsprojects.com/)
-[![Accuracy](https://img.shields.io/badge/Test%20Accuracy-96.0%25-brightgreen.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
-
 **HarvestAI** is an AI-powered agricultural intelligence web application and REST API designed to detect crop maturity levels in real time. It assists farmers, agricultural logistics teams, and produce distributors in identifying the optimal harvest window across three key ripeness stages: **`UNRIPE`**, **`RIPE`**, and **`OVERRIPE`**.
 
 ---
@@ -127,6 +121,6 @@ Analyzes an uploaded crop image and returns maturity classifications with confid
 
 ## 👤 Author
 
-**S.S. Manikanda Prabu**  
-- **GitHub**: [@SSManikandaprabu](https://github.com/SSManikandaprabu)  
+**S.S. Manikanda Prabu**
+- **GitHub**: [@SSManikandaprabu](https://github.com/SSManikandaprabu)
 - **LinkedIn**: [S.S. Manikanda Prabu](https://www.linkedin.com/in/s-s-manikanda-prabu-40070b325/)
